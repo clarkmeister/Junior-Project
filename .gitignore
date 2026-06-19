@@ -1,0 +1,5 @@
+# Junior Project
+bin/
+obj/
+.vs/
+*.user
